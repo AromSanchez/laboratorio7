@@ -1,0 +1,49 @@
+body {
+  margin: 0;
+  font-family: Arial, sans-serif;
+  background: #0b0f0c;
+  color: #e6ffe9;
+}
+
+input {
+  width: 100%;
+  padding: 12px;
+  margin: 8px 0;
+  border: 1px solid #1f3d2a;
+  background: #0f1a13;
+  color: #e6ffe9;
+  border-radius: 6px;
+  outline: none;
+}
+
+button {
+  width: 100%;
+  padding: 12px;
+  margin-top: 12px;
+  background: #19c37d;
+  border: none;
+  color: black;
+  font-weight: bold;
+  border-radius: 6px;
+  cursor: pointer;
+  transition: 0.2s;
+}
+
+button:hover {
+  background: #14a86a;
+}
+
+.container {
+  max-width: 380px;
+  margin: 80px auto;
+  padding: 24px;
+  background: #0f1511;
+  border: 1px solid #1f3d2a;
+  border-radius: 12px;
+  box-shadow: 0 0 25px rgba(25, 195, 125, 0.15);
+}
+
+h2 {
+  text-align: center;
+  color: #19c37d;
+}
